@@ -1,0 +1,9 @@
+name: invisible-browser
+version: 1.0.0
+description: "Invisible Playwright - C++-level stealth Firefox that passes all bot detection tests. Drop-in browser replacement with zero detectable seams."
+author: feder-cr (Hermes integration)
+kind: backend
+provides_browser_providers:
+  - invisible_playwright
+provides_toolsets:
+  - invisible_browser
